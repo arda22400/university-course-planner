@@ -5,7 +5,7 @@ prerequisites as a directed graph, finds a valid course order, detects circular 
 lists the courses a student can take next.
 
 - Student: ibrahim arda akyel 
-- Repository: 
+- Repository: https://github.com/arda22400/university-course-planner
 
 ## Install and run
 
