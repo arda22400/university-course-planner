@@ -1,0 +1,9 @@
+# Small test file: B -> C -> D -> B is circular.
+COURSE;A;Course A;5
+COURSE;B;Course B;5
+COURSE;C;Course C;5
+COURSE;D;Course D;5
+PREREQ;A;B
+PREREQ;B;C
+PREREQ;C;D
+PREREQ;D;B
